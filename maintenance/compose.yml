@@ -16,7 +16,7 @@ services:
     labels:
       - traefik.enable=true
       - traefik.docker.network=traefik
-      - traefik.http.routers.geomind-maintenance.rule=Host(`geomind.team`) || Host(`api.geomind.team`)
+      - traefik.http.routers.geomind-maintenance.rule=Host(`geomind.team`) || Host(`app.geomind.team`) || Host(`api.geomind.team`)
       - traefik.http.routers.geomind-maintenance.priority=1
       - traefik.http.routers.geomind-maintenance.entrypoints=websecure
       - traefik.http.routers.geomind-maintenance.tls=true
