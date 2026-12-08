@@ -33,7 +33,6 @@ the frontend.
 | [PostgreSQL](postgres/README.md) | `geomind-postgres` | `postgres:5432` |
 | [Redis](redis/README.md) | `geomind-redis` | `redis:6379` |
 | [MinIO](minio/README.md) | `geomind-minio` | `minio:9000` |
-| [pgAdmin](pgadmin/README.md) | `geomind-pgadmin` | `https://pgadmin.geomind.team` |
 
 Start a service from its directory:
 
