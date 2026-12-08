@@ -2,7 +2,7 @@ name: geomind-redis
 
 services:
   redis:
-    image: redis:7-alpine
+    image: redis:8.12-alpine
     container_name: geomind-redis
     restart: unless-stopped
     # Preserve per-service ACLs; refresh only the administrator password.
@@ -15,6 +15,7 @@ services:
         { grep -v '^user default ' /data/users.acl || true; } > /data/users.acl.new
         printf 'user default on #%s ~* &* +@all\n' "$$digest" >> /data/users.acl.new
         mv /data/users.acl.new /data/users.acl
+        chown redis:redis /data/users.acl
         chmod 600 /data/users.acl
         exec docker-entrypoint.sh redis-server --appendonly yes --aclfile /data/users.acl
     environment:

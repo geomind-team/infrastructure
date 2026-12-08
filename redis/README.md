@@ -1,6 +1,6 @@
 # Redis
 
-Redis 7 with AOF persistence and ACLs on the private `geomind` network.
+Redis 8 with AOF persistence and ACLs on the private `geomind` network.
 
 - Address: `redis:6379`
 - Volume: `geomind-redis-data`
