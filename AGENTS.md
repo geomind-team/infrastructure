@@ -1,6 +1,6 @@
 # Geomind infrastructure: agent guide
 
-Shared services for geomind.team: the data stores (Postgres, Redis, MinIO, InfluxDB, ChromaDB, pgAdmin), and SearXNG, the internal web search of the agents' `web_search`. One folder per service, each with its own
+Shared services for geomind.team: the data stores (Postgres, Redis, MinIO, pgAdmin). One folder per service, each with its own
 `compose.yml` and `.env` copied from its `.env.example`. The applications deploy from their own
 repos. The proxy is the server's shared Traefik (`shared-traefik` on the `traefik` network),
 which this repo no longer holds. [README.md](README.md) has the start order, the addresses and the networks.

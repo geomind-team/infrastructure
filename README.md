@@ -34,10 +34,6 @@ the frontend.
 | [Redis](redis/README.md) | `geomind-redis` | `redis:6379` |
 | [MinIO](minio/README.md) | `geomind-minio` | `minio:9000` |
 | [pgAdmin](pgadmin/README.md) | `geomind-pgadmin` | `https://pgadmin.geomind.team` |
-| [ChromaDB](chromadb/README.md) | `geomind-chromadb` | `chromadb:8000` |
-| [InfluxDB](influxdb/README.md) | `geomind-influxdb` | `influxdb:8086` |
-| [SearXNG](searxng/README.md) | `geomind-searxng` | `searxng:8080` (internal only) |
-| [Maintenance page](maintenance/README.md) | `geomind-maintenance` | fallback for `geomind.team` and `api.geomind.team` during a deploy |
 
 Start a service from its directory:
 
