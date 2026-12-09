@@ -1,4 +1,4 @@
-# .claude: what agents read (infrastructure)
+# .claude: what agents read (docker-compose)
 
 `.claude/` holds what agents and Claude Code sessions read about this repo; `docs/` holds what
 people read. Read both, and the project-wide context in the project root (`../.claude/AGENTS.md`,

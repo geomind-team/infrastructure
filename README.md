@@ -1,4 +1,4 @@
-# Geomind infrastructure
+# Geomind docker-compose
 
 Shared services only: the data stores and their consoles. The proxy is the server's
 shared Traefik (`shared-traefik`, outside this repo); services join its external `traefik`

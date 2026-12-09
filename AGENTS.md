@@ -1,4 +1,4 @@
-# Geomind infrastructure: agent guide
+# Geomind docker-compose: agent guide
 
 Shared services for geomind.team: the data stores (Postgres, Redis, MinIO). One folder per service, each with its own
 `compose.yml` and `.env` copied from its `.env.example`. The applications deploy from their own
